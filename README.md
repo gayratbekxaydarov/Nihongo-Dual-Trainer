@@ -41,4 +41,4 @@ Eslatmalar:
 
 - Eng yaxshi ishlaydigan brauzer: **Chrome** (kompyuter va Android). Firefox ovoz aniqlashni qo'llab-quvvatlamaydi, iPhone'dagi Safari'da cheklovlar bor.
 - Internet kerak: Chrome ovozni Google serverida aniqlaydi.
-- Talaffuzni ovozda aytish uchun qurilmada yapon ovozi bo'lishi kerak.
+- Talaffuzni ovozda aytish uchun qurilmada yapon ovozi bo'lishi kerak..
